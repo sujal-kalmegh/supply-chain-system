@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap');
+
+:root {
+  --bg-void:       #050810;
+  --bg-panel:      #090d1a;
+  --bg-card:       #0d1225;
+  --border-dim:    #1a2340;
+  --border-glow:   #1e3a6e;
+  --accent-blue:   #0ea5e9;
+  --accent-cyan:   #06b6d4;
+  --accent-green:  #10b981;
+  --accent-red:    #ef4444;
+  --accent-amber:  #f59e0b;
+  --accent-purple: #8b5cf6;
+  --text-primary:  #e2e8f0;
+  --text-secondary:#64748b;
+  --text-dim:      #334155;
+  --glow-blue:     0 0 20px rgba(14,165,233,0.3);
+  --glow-green:    0 0 20px rgba(16,185,129,0.3);
+  --glow-red:      0 0 20px rgba(239,68,68,0.3);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: var(--bg-void);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(14,165,233,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(14,165,233,0.025) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  top: -200px;
+  left: 0; right: 0;
+  height: 200px;
+  background: linear-gradient(to bottom, transparent, rgba(14,165,233,0.025), transparent);
+  animation: scan 9s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes scan { 100% { top: 100vh; } }
+
+#root { position: relative; z-index: 1; }
