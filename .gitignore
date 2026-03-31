@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+env/
+
+# Models (large binary files — regenerate with training scripts)
+models/*.pkl
+models/*.json
+
+# Generated data (regenerate with generate_data.py)
+data/supply_chain_data.csv
+data/processed_data.csv
+
+# Node / React
+frontend-new/node_modules/
+frontend-new/build/
+frontend-new/.env.local
+frontend-new/.env.development.local
+frontend-new/.env.test.local
+frontend-new/.env.production.local
+frontend-new/npm-debug.log*
+frontend-new/yarn-debug.log*
+frontend-new/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
